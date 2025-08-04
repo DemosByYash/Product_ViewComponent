@@ -1,0 +1,1320 @@
+{
+  "Version": 1,
+  "Hash": "colfabIdUueDNu9O592yTMb2tMK7iunoI/Y76T8nZ+o=",
+  "Source": "Products_ViewComponent",
+  "BasePath": "_content/Products_ViewComponent",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Products_ViewComponent\\wwwroot",
+      "Source": "Products_ViewComponent",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\3j88zd81r3-jlehwik9n2.gz",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "StyleSheet#[.{fingerprint=jlehwik9n2}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\StyleSheet.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "p35fcfjw7z",
+      "Integrity": "a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\StyleSheet.css"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\lwndjo5g50-zk2lp4zj8i.gz",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "JavaScript#[.{fingerprint=zk2lp4zj8i}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\JavaScript.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ki6ezbnqpw",
+      "Integrity": "fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\JavaScript.js"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\1.png",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "images/1#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ohbhxyeyy1",
+      "Integrity": "bD3hE11PB7lgUmP0naX+61UdZOst8VInX7UREsQ7AqI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\1.png"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\2.png",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "images/2#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "qslkx21vx1",
+      "Integrity": "WoT/JCPKHapqrdv/kmpJUDviGiR9y+JM3jSi6teJe3A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\2.png"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\3.png",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "images/3#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "gr7sth54ve",
+      "Integrity": "tHgkj/dxcpPEBANoe93CBYCe3fSmtlTSoa8Z0OQsXhk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\3.png"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\4.png",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "images/4#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "45eu8fi9st",
+      "Integrity": "6FjeA28iQwy8PaV77WOFCJq2sbMGIsUl5YJJggqXxaY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\4.png"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\5.png",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "images/5#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "irjxobqt7a",
+      "Integrity": "shk4tUrqAeKv6iiyWs5lGdI7r10fgFCST0nIJgwFpwU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\5.png"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\6.png",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "images/6#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1qrdumkj75",
+      "Integrity": "mcNL3J+2g7UrcD3JZ7bcm5md1cKmrnECcJm+bwphm6M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\6.png"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\JavaScript.js",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "JavaScript#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zk2lp4zj8i",
+      "Integrity": "rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\JavaScript.js"
+    },
+    {
+      "Identity": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\StyleSheet.css",
+      "SourceId": "Products_ViewComponent",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\",
+      "BasePath": "_content/Products_ViewComponent",
+      "RelativePath": "StyleSheet#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jlehwik9n2",
+      "Integrity": "J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\StyleSheet.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/1.ohbhxyeyy1.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222789"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bD3hE11PB7lgUmP0naX+61UdZOst8VInX7UREsQ7AqI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:10:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ohbhxyeyy1"
+        },
+        {
+          "Name": "label",
+          "Value": "images/1.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-bD3hE11PB7lgUmP0naX+61UdZOst8VInX7UREsQ7AqI="
+        }
+      ]
+    },
+    {
+      "Route": "images/1.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\1.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "222789"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"bD3hE11PB7lgUmP0naX+61UdZOst8VInX7UREsQ7AqI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:10:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-bD3hE11PB7lgUmP0naX+61UdZOst8VInX7UREsQ7AqI="
+        }
+      ]
+    },
+    {
+      "Route": "images/2.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\2.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172577"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WoT/JCPKHapqrdv/kmpJUDviGiR9y+JM3jSi6teJe3A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:11:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WoT/JCPKHapqrdv/kmpJUDviGiR9y+JM3jSi6teJe3A="
+        }
+      ]
+    },
+    {
+      "Route": "images/2.qslkx21vx1.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\2.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "172577"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WoT/JCPKHapqrdv/kmpJUDviGiR9y+JM3jSi6teJe3A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:11:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qslkx21vx1"
+        },
+        {
+          "Name": "label",
+          "Value": "images/2.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WoT/JCPKHapqrdv/kmpJUDviGiR9y+JM3jSi6teJe3A="
+        }
+      ]
+    },
+    {
+      "Route": "images/3.gr7sth54ve.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "341839"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tHgkj/dxcpPEBANoe93CBYCe3fSmtlTSoa8Z0OQsXhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:11:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "gr7sth54ve"
+        },
+        {
+          "Name": "label",
+          "Value": "images/3.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tHgkj/dxcpPEBANoe93CBYCe3fSmtlTSoa8Z0OQsXhk="
+        }
+      ]
+    },
+    {
+      "Route": "images/3.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "341839"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tHgkj/dxcpPEBANoe93CBYCe3fSmtlTSoa8Z0OQsXhk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:11:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tHgkj/dxcpPEBANoe93CBYCe3fSmtlTSoa8Z0OQsXhk="
+        }
+      ]
+    },
+    {
+      "Route": "images/4.45eu8fi9st.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\4.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "186838"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6FjeA28iQwy8PaV77WOFCJq2sbMGIsUl5YJJggqXxaY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:12:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "45eu8fi9st"
+        },
+        {
+          "Name": "label",
+          "Value": "images/4.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6FjeA28iQwy8PaV77WOFCJq2sbMGIsUl5YJJggqXxaY="
+        }
+      ]
+    },
+    {
+      "Route": "images/4.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\4.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "186838"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6FjeA28iQwy8PaV77WOFCJq2sbMGIsUl5YJJggqXxaY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:12:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6FjeA28iQwy8PaV77WOFCJq2sbMGIsUl5YJJggqXxaY="
+        }
+      ]
+    },
+    {
+      "Route": "images/5.irjxobqt7a.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\5.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "254732"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"shk4tUrqAeKv6iiyWs5lGdI7r10fgFCST0nIJgwFpwU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:12:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "irjxobqt7a"
+        },
+        {
+          "Name": "label",
+          "Value": "images/5.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-shk4tUrqAeKv6iiyWs5lGdI7r10fgFCST0nIJgwFpwU="
+        }
+      ]
+    },
+    {
+      "Route": "images/5.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\5.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "254732"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"shk4tUrqAeKv6iiyWs5lGdI7r10fgFCST0nIJgwFpwU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:12:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-shk4tUrqAeKv6iiyWs5lGdI7r10fgFCST0nIJgwFpwU="
+        }
+      ]
+    },
+    {
+      "Route": "images/6.1qrdumkj75.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "274872"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mcNL3J+2g7UrcD3JZ7bcm5md1cKmrnECcJm+bwphm6M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:12:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1qrdumkj75"
+        },
+        {
+          "Name": "label",
+          "Value": "images/6.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mcNL3J+2g7UrcD3JZ7bcm5md1cKmrnECcJm+bwphm6M="
+        }
+      ]
+    },
+    {
+      "Route": "images/6.png",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\images\\6.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "274872"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mcNL3J+2g7UrcD3JZ7bcm5md1cKmrnECcJm+bwphm6M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 05:12:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mcNL3J+2g7UrcD3JZ7bcm5md1cKmrnECcJm+bwphm6M="
+        }
+      ]
+    },
+    {
+      "Route": "JavaScript.js",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\lwndjo5g50-zk2lp4zj8i.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "499"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 12:06:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k="
+        }
+      ]
+    },
+    {
+      "Route": "JavaScript.js",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\JavaScript.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1230"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 12:06:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k="
+        }
+      ]
+    },
+    {
+      "Route": "JavaScript.js.gz",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\lwndjo5g50-zk2lp4zj8i.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "499"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 12:06:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8="
+        }
+      ]
+    },
+    {
+      "Route": "JavaScript.zk2lp4zj8i.js",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\lwndjo5g50-zk2lp4zj8i.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002000000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "499"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 12:06:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zk2lp4zj8i"
+        },
+        {
+          "Name": "label",
+          "Value": "JavaScript.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k="
+        }
+      ]
+    },
+    {
+      "Route": "JavaScript.zk2lp4zj8i.js",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\JavaScript.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1230"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 12:06:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zk2lp4zj8i"
+        },
+        {
+          "Name": "label",
+          "Value": "JavaScript.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-rcaXvidHBLCGVNNTaAPIM9SYA1zX/07fR0vTcli3M/k="
+        }
+      ]
+    },
+    {
+      "Route": "JavaScript.zk2lp4zj8i.js.gz",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\lwndjo5g50-zk2lp4zj8i.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "499"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 12:06:04 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zk2lp4zj8i"
+        },
+        {
+          "Name": "label",
+          "Value": "JavaScript.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fBeWgLdYCFRmmcPfAaxGmD0HZoDuccfKC82uzD9DEZ8="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet.css",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\3j88zd81r3-jlehwik9n2.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003134796238"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "318"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 08:20:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet.css",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\StyleSheet.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "618"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 08:20:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet.css.gz",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\3j88zd81r3-jlehwik9n2.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "318"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 08:20:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet.jlehwik9n2.css",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\3j88zd81r3-jlehwik9n2.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003134796238"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "318"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 08:20:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jlehwik9n2"
+        },
+        {
+          "Name": "label",
+          "Value": "StyleSheet.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet.jlehwik9n2.css",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwroot\\StyleSheet.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "618"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 08:20:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jlehwik9n2"
+        },
+        {
+          "Name": "label",
+          "Value": "StyleSheet.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-J4wsvv+okYJmoAq5bXOakGMMfp1io23pgcDZw0UrvJI="
+        }
+      ]
+    },
+    {
+      "Route": "StyleSheet.jlehwik9n2.css.gz",
+      "AssetFile": "D:\\C#\\Console Apps\\Products_ViewComponent\\obj\\Debug\\net9.0\\compressed\\3j88zd81r3-jlehwik9n2.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "318"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 04 Aug 2025 08:20:30 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jlehwik9n2"
+        },
+        {
+          "Name": "label",
+          "Value": "StyleSheet.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-a+CYJRMmfx3RrbV0Mu8670Uu/OQS05vrSCkGMwBaGPE="
+        }
+      ]
+    }
+  ]
+}

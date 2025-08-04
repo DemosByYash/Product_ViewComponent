@@ -1,0 +1,10 @@
+D:\C#\Console Apps\Products_ViewComponent\wwwroot\StyleSheet.css
+D:\C#\Console Apps\Products_ViewComponent\wwwroot\JavaScript.js
+wwwroot\images\1.png
+wwwroot\images\2.png
+wwwroot\images\3.png
+wwwroot\images\4.png
+wwwroot\images\5.png
+wwwroot\images\6.png
+wwwroot\JavaScript.js
+wwwroot\StyleSheet.css

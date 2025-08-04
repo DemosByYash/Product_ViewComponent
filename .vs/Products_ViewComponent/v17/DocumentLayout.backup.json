@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\Console Apps\\Products_ViewComponent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\wwwroot\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:wwwroot\\javascript.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\viewcomponents\\vcproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:viewcomponents\\vcproductsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\views\\shared\\components\\vcproducts\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:views\\shared\\components\\vcproducts\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\wwwroot\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:wwwroot\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\products_viewcomponent.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:products_viewcomponent.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|d:\\c#\\console apps\\products_viewcomponent\\views\\home\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E288F89-8615-45E0-AE2E-0DA2A38CF593}|Products_ViewComponent.csproj|solutionrelative:views\\home\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:53:30.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JavaScript.js",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwRoot\\JavaScript.js",
+              "RelativeDocumentMoniker": "wwwRoot\\JavaScript.js",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwRoot\\JavaScript.js",
+              "RelativeToolTip": "wwwRoot\\JavaScript.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-04T11:45:43.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StyleSheet.css",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwRoot\\StyleSheet.css",
+              "RelativeDocumentMoniker": "wwwRoot\\StyleSheet.css",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\wwwRoot\\StyleSheet.css",
+              "RelativeToolTip": "wwwRoot\\StyleSheet.css",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-04T08:20:25.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Shared\\Components\\VCProducts\\Default.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Components\\VCProducts\\Default.cshtml",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Shared\\Components\\VCProducts\\Default.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Components\\VCProducts\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T05:06:57.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "Models\\Products.cs",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Models\\Products.cs",
+              "RelativeToolTip": "Models\\Products.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T04:36:48.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T05:00:49.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T01:31:12.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VCProductsViewComponent.cs",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\ViewComponents\\VCProductsViewComponent.cs",
+              "RelativeDocumentMoniker": "ViewComponents\\VCProductsViewComponent.cs",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\ViewComponents\\VCProductsViewComponent.cs",
+              "RelativeToolTip": "ViewComponents\\VCProductsViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T01:27:20.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACMAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T04:58:27.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T06:11:54.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Products_ViewComponent.csproj",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Products_ViewComponent.csproj",
+              "RelativeDocumentMoniker": "Products_ViewComponent.csproj",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Products_ViewComponent.csproj",
+              "RelativeToolTip": "Products_ViewComponent.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T01:25:03.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Home\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_ViewStart.cshtml",
+              "ToolTip": "D:\\C#\\Console Apps\\Products_ViewComponent\\Views\\Home\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\Home\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T01:39:23.158Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

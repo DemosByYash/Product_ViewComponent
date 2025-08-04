@@ -1,0 +1,10 @@
+﻿<div class="productContainer">
+	@foreach (Products product in Model)
+	{
+		<div class="product-card">
+			<p>@product.ProductName</p>
+			<p>@product.Price</p>
+			<p>@product.Category</p>
+		</div>
+	}
+</div>
